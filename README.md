@@ -1,2 +1,2 @@
 # static-web-page
-file:///C:/Users/acer/Static%20Web%20Page.html
+https://soundaryatut-max.github.io/static-web-page/staticwebpage.html
